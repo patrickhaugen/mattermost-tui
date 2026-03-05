@@ -1,6 +1,16 @@
-from .channel_list import ChannelList
-from .input_window import InputWindow
-from .post_window import PostWindow
-from .team_list import TeamList
+from .channel_list import ChannelList as ChannelList
+from .channel_list import Channel as Channel
+from .input_window import InputWindow as InputWindow
+from .input_window import PostInput as PostInput
 
-__ALL__ = ['ChannelList','InputWindow','PostWindow','TeamList']
+from .post_window import PostWindow as PostWindow
+
+# from .team_list import TeamList
+
+__ALL__ = [
+    "Channel",
+    "ChannelList",
+    "InputWindow",
+    "PostInput",
+    "PostWindow",
+]  #'TeamList']
